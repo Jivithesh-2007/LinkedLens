@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Georgia", "Playfair Display", serif;
+  
+  /* Sophisticated Dark Palette variables matching design */
+  --color-brand-bg: #050810;
+  --color-brand-card: rgba(255, 255, 255, 0.05);
+  --color-brand-blue: #2563eb;
+  --color-brand-cyan: #06b6d4;
+
+  /* Shared transitions & animations */
+  --animate-fade-in: fade-in 0.35s ease-out forwards;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Base style resets */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-brand-bg);
+  color: #e0e1e6;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+/* Custom gorgeous scrollbar for our dark theme dashboard */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050810;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}

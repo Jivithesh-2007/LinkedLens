@@ -1,0 +1,8 @@
+{
+  "name": "LinkedLens",
+  "description": "AI-Powered LinkedIn Profile Scorer & Analyzer web application return detailed grade, strengths, skill gap indicators, and optimizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
